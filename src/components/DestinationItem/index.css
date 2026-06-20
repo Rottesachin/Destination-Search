@@ -1,0 +1,9 @@
+.image-card-container {
+  background-color: white;
+  list-style-type: none;
+  margin: 10px;
+}
+.image {
+  width: 150px;
+  height: auto;
+}
